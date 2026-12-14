@@ -1,0 +1,24 @@
+
+[
+  {
+    "Author": "ActionGuard",
+    "Name": "Action Guard",
+    "InternalName": "ActionGuard",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "全ジョブの移動スキルの誤爆を防止するプラグインです。",
+    "Punchline": "移動スキルの誤爆をダブルタップで防止します。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/mimio1151/ActionGuard",
+    "Tags": [
+      "utility",
+      "combat",
+      "movement"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/mimio1151/ActionGuard/releases/download/v0.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/mimio1151/ActionGuard/releases/download/v0.2.0/latest.zip",
+    "DownloadCount": 0
+  }
+]
